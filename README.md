@@ -58,6 +58,17 @@ recipe-manager/
 │   │   └── App.css
 │   └── package.json
 │
+├── screenshots/
+│   ├── 01-discover.png
+│   ├── 02-recipe-details.png
+│   ├── 03-add-recipe.png
+│   ├── 04-what-can-i-cook.png
+│   ├── 05-similar-recipes.png
+│   ├── 06-to-try.png
+│   ├── 07-favourites.png
+│   ├── 08-search-and-filtering.png
+│   └── 09-auto-detect-food-type-and-category.png
+│
 └── README.md
 ```
 
@@ -71,8 +82,8 @@ recipe-manager/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/<REPOSITORY_NAME>.git
-cd <REPOSITORY_NAME>
+git clone https://github.com/Sreyaa04/shaapaad-recipe-manager.git
+cd shaapaad-recipe-manager
 ```
 
 ### 2. Start the Backend
@@ -120,9 +131,34 @@ Open the local URL displayed by Vite, usually:
 | PUT | `/api/recipes/{recipe_id}` | Update a recipe |
 | DELETE | `/api/recipes/{recipe_id}` | Delete a recipe |
 
-## Screenshots
+## Application Screenshots
 
-Screenshots of the application will be added here.
+### 1. Discover Recipes
+![Discover](screenshots/01-discover.png)
+
+### 2. Recipe Details
+![Recipe Details](screenshots/02-recipe-details.png)
+
+### 3. Add Recipe
+![Add Recipe](screenshots/03-add-recipe.png)
+
+### 4. What Can I Cook?
+![What Can I Cook](screenshots/04-what-can-i-cook.png)
+
+### 5. Similar Recipes
+![Similar Recipes](screenshots/05-similar-recipes.png)
+
+### 6. To Try
+![To Try](screenshots/06-to-try.png)
+
+### 7. Favourites
+![Favourites](screenshots/07-favourites.png)
+
+### 8. Search and Filtering
+![Search and Filtering](screenshots/08-search-and-filtering.png)
+
+### 9. Automatic Food Type and Category Detection
+![Auto Detect](screenshots/09-auto-detect-food-type-and-category.png)
 
 ## Database
 
