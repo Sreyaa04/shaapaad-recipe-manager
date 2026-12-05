@@ -1,22 +1,32 @@
 
 # Shaapaad – Recipe Manager
 
-Shaapaad is a recipe management application that helps users organize their recipes, explore their collection, and discover dishes based on the ingredients they have available.
+Shaapaad is a full-stack recipe management application that helps users organize their recipes, explore their collection, and discover dishes based on the ingredients they have available.
+
+**Demo Video:** [Watch the project demo](https://youtu.be/ol8BFf9U9Pw)
+
+**Project Documentation:** [Shaapaad Project Documentation](docs/Shaapaad_Project_Documentation.pdf)
+
+**GitHub Repository:** [Shaapaad – Recipe Manager](https://github.com/Sreyaa04/shaapaad-recipe-manager)
 
 ## Features
 
-- Add, view, edit and delete recipes.
-- Store recipe names, ingredients, cooking steps and image URLs.
-- Automatically detect vegetarian and non-vegetarian recipes.
-- Automatically identify recipe categories.
+- Add, view, edit, and delete recipes.
+- Store recipe names, ingredients, cooking steps, and image URLs.
 - Search recipes by name or ingredients.
-- Filter recipes by category, meal type and food type.
+- Filter recipes by category, meal type, and food type.
 - Save and manage favourite recipes.
 - Maintain a separate collection of recipes marked as To Try.
-- Find recipes using available ingredients.
-- View matched and missing ingredients with a match percentage.
-- Discover similar recipes based on common ingredients.
 - Load sample recipes automatically when the database is empty.
+
+## Additional Features
+
+- **What Can I Cook?** – Find recipes using the ingredients currently available.
+- **Ingredient Matching** – View matched ingredients, missing ingredients, and a match percentage.
+- **Similar Recipes** – Discover recipes that share common ingredients.
+- **Automatic Detection** – Detect vegetarian or non-vegetarian food types and identify recipe categories based on recipe information.
+
+The ingredient matching, similarity suggestions, and automatic detection features use rule-based logic.
 
 ## Technologies Used
 
@@ -39,7 +49,7 @@ Shaapaad is a recipe management application that helps users organize their reci
 ## Project Structure
 
 ```text
-recipe-manager/
+shaapaad-recipe-manager/
 ├── backend/
 │   ├── app/
 │   │   ├── models/
@@ -69,6 +79,9 @@ recipe-manager/
 │   ├── 08-search-and-filtering.png
 │   └── 09-auto-detect-food-type-and-category.png
 │
+├── docs/
+│   └── Shaapaad_Project_Documentation.pdf
+│
 └── README.md
 ```
 
@@ -77,7 +90,8 @@ recipe-manager/
 ### Prerequisites
 
 - Python 3
-- Node.js and npm
+- Node.js
+- npm
 
 ### 1. Clone the Repository
 
@@ -88,7 +102,7 @@ cd shaapaad-recipe-manager
 
 ### 2. Start the Backend
 
-Open a terminal:
+Open a terminal and run:
 
 ```bash
 cd backend
@@ -108,7 +122,7 @@ API documentation:
 
 ### 3. Start the Frontend
 
-Open a second terminal:
+Open a second terminal from the project root:
 
 ```bash
 cd frontend
@@ -116,7 +130,7 @@ npm install
 npm run dev
 ```
 
-Open the local URL displayed by Vite, usually:
+Open the local URL displayed by Vite. It is usually:
 
 `http://localhost:5173`
 
@@ -127,14 +141,14 @@ Open the local URL displayed by Vite, usually:
 | POST | `/api/recipes/` | Create a recipe |
 | GET | `/api/recipes/` | Retrieve all recipes |
 | GET | `/api/recipes/suggest` | Find recipes using available ingredients |
-| GET | `/api/recipes/{recipe_id}` | Retrieve a recipe |
+| GET | `/api/recipes/{recipe_id}` | Retrieve a recipe by ID |
 | PUT | `/api/recipes/{recipe_id}` | Update a recipe |
 | DELETE | `/api/recipes/{recipe_id}` | Delete a recipe |
 
 ## Application Screenshots
 
 ### 1. Discover Recipes
-![Discover](screenshots/01-discover.png)
+![Discover Recipes](screenshots/01-discover.png)
 
 ### 2. Recipe Details
 ![Recipe Details](screenshots/02-recipe-details.png)
@@ -158,12 +172,12 @@ Open the local URL displayed by Vite, usually:
 ![Search and Filtering](screenshots/08-search-and-filtering.png)
 
 ### 9. Automatic Food Type and Category Detection
-![Auto Detect](screenshots/09-auto-detect-food-type-and-category.png)
+![Automatic Detection](screenshots/09-auto-detect-food-type-and-category.png)
 
 ## Database
 
-The application uses SQLite with SQLAlchemy for database operations. Sample recipes are inserted automatically when the database is empty.
+The application uses SQLite for data storage and SQLAlchemy for database operations. Sample recipes are inserted automatically when the database is empty.
 
 ## Author
 
-Developed as a Full Stack development project.
+**Sreya E.**
