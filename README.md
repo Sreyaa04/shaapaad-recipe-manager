@@ -31,6 +31,7 @@ The ingredient matching, similarity suggestions, and automatic detection feature
 ## Technologies Used
 
 ### Frontend
+
 - React
 - Vite
 - JavaScript
@@ -40,6 +41,7 @@ The ingredient matching, similarity suggestions, and automatic detection feature
 - CSS
 
 ### Backend
+
 - Python
 - FastAPI
 - SQLAlchemy
@@ -148,30 +150,39 @@ Open the local URL displayed by Vite. It is usually:
 ## Application Screenshots
 
 ### 1. Discover Recipes
+
 ![Discover Recipes](screenshots/01-discover.png)
 
 ### 2. Recipe Details
+
 ![Recipe Details](screenshots/02-recipe-details.png)
 
 ### 3. Add Recipe
+
 ![Add Recipe](screenshots/03-add-recipe.png)
 
 ### 4. What Can I Cook?
+
 ![What Can I Cook](screenshots/04-what-can-i-cook.png)
 
 ### 5. Similar Recipes
+
 ![Similar Recipes](screenshots/05-similar-recipes.png)
 
 ### 6. To Try
+
 ![To Try](screenshots/06-to-try.png)
 
 ### 7. Favourites
+
 ![Favourites](screenshots/07-favourites.png)
 
 ### 8. Search and Filtering
+
 ![Search and Filtering](screenshots/08-search-and-filtering.png)
 
 ### 9. Automatic Food Type and Category Detection
+
 ![Automatic Detection](screenshots/09-auto-detect-food-type-and-category.png)
 
 ## Database
